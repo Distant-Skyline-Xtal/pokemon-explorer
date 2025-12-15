@@ -1,0 +1,15 @@
+overwrite: true
+schema: "https://graphql.pokeapi.co/v1beta2"
+documents: "src/graphql/**/*.ts"
+generates: 
+  src/graphql/types.generated.ts: 
+    plugins: 
+      - "typescript"
+      - "typescript-operations"
+      - "typescript-react-apollo"
+    config: 
+      withHooks: true
+      withComponent: false
+      withHOC: false
+      avoidOptionals: false
+      maybeValue: T | null
